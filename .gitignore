@@ -1,0 +1,33 @@
+﻿# secrets: never commit these
+.env
+
+# downloaded papers and local caches
+papers/
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# raw run outputs and logs (large, regenerated)
+results*.csv
+http_load_results.csv
+retrieval_compare_rows.csv
+*_rows.csv
+results_v2_parts/
+answers_log.jsonl
+load_timeline.jsonl
+stand_in_stats*.jsonl
+tables.md
+
+# personal notes, keep local
+RESUME.md

@@ -1,0 +1,288 @@
+[
+ {
+  "id": "ia01",
+  "type": "named",
+  "question": "In the Transformer, what is the role of the residual connections?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "residual",
+   "normaliz"
+  ],
+  "note": "Sec 3.1."
+ },
+ {
+  "id": "ia02",
+  "type": "named",
+  "question": "What does the third sub-layer in each Transformer decoder layer do?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "encoder",
+   "multi-head"
+  ],
+  "note": "Sec 3.1."
+ },
+ {
+  "id": "ia03",
+  "type": "unnamed",
+  "question": "How are queries, keys and values obtained in multi-head attention?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "linear",
+   "project"
+  ],
+  "note": "Sec 3.2.2. Names no paper."
+ },
+ {
+  "id": "ia04",
+  "type": "named",
+  "question": "What does the Transformer paper say about long sequences and restricting self-attention to a neighbourhood?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "neighborhood|neighbourhood",
+   "path length"
+  ],
+  "note": "Sec 4."
+ },
+ {
+  "id": "ib01",
+  "type": "adversarial",
+  "question": "How does Moshi's Depth Transformer generate the audio tokens within a time step?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "depth",
+   "codebook"
+  ],
+  "note": "Sec 3.4.1. Contains 'Transformer' but is about Moshi."
+ },
+ {
+  "id": "ib02",
+  "type": "named",
+  "question": "What training stages does Moshi go through?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "pre-training|pretraining",
+   "post-training|fine-tun"
+  ],
+  "note": "Sec 4.4."
+ },
+ {
+  "id": "ib03",
+  "type": "named",
+  "question": "How does Moshi handle overlapping speech from the user and from itself?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "stream",
+   "overlap"
+  ],
+  "note": "Sec 3.4.3."
+ },
+ {
+  "id": "ib04",
+  "type": "unnamed",
+  "question": "How does the audio codec distil semantic information into its first codebook?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "distil",
+   "codebook"
+  ],
+  "note": "Sec 3.3.2. Names no paper."
+ },
+ {
+  "id": "ib05",
+  "type": "named",
+  "question": "What watermarking approach does Moshi describe, and how robust is it?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "watermark",
+   "robust"
+  ],
+  "note": "Sec 6.4."
+ },
+ {
+  "id": "ib06",
+  "type": "unnamed",
+  "question": "What is inner monologue and why does it help?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "inner monologue",
+   "text"
+  ],
+  "note": "Sec 3.4.4. 'inner monologue' is not an alias."
+ },
+ {
+  "id": "ic01",
+  "type": "named",
+  "question": "How much does H-Net compress the byte sequence at each stage?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "compress",
+   "stage"
+  ],
+  "note": "Sec 2. Topic word 'compress' also fits other papers."
+ },
+ {
+  "id": "ic02",
+  "type": "named",
+  "question": "What chunking boundaries does H-Net learn on its own, without supervision?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "boundar",
+   "learn"
+  ],
+  "note": "Sec 3."
+ },
+ {
+  "id": "ic03",
+  "type": "named",
+  "question": "How does H-Net compare with a tokenized Transformer at equal compute?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "BPE|tokeniz",
+   "Transformer"
+  ],
+  "note": "Sec 3.1. Contains 'Transformer' but is about H-Net."
+ },
+ {
+  "id": "ic04",
+  "type": "unnamed",
+  "question": "What is the role of the dechunking layer in a hierarchical sequence model?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "dechunk"
+  ],
+  "note": "Sec 2.2.2. Names no paper."
+ },
+ {
+  "id": "ic05",
+  "type": "named",
+  "question": "What does the H-Net ablation say about the smoothing module?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "smoothing",
+   "ablat"
+  ],
+  "note": "Sec 3.3."
+ },
+ {
+  "id": "ic06",
+  "type": "named",
+  "question": "What limitations or future work does the H-Net paper discuss?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "future|limitation"
+  ],
+  "note": "Sec 4."
+ },
+ {
+  "id": "iu01",
+  "type": "unanswerable",
+  "question": "What does the Transformer paper say about image classification on CIFAR-10?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not in the paper.",
+  "must_not_contain": [
+   "cifar"
+  ]
+ },
+ {
+  "id": "iu02",
+  "type": "unanswerable",
+  "question": "How does Moshi perform on Hindi speech recognition?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "hindi"
+  ]
+ },
+ {
+  "id": "iu03",
+  "type": "unanswerable",
+  "question": "What is H-Net's accuracy on the SQuAD reading benchmark?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "squad"
+  ]
+ },
+ {
+  "id": "iu04",
+  "type": "unanswerable",
+  "question": "How well does the Transformer translate English to Korean?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "korean"
+  ]
+ },
+ {
+  "id": "iu05",
+  "type": "unanswerable",
+  "question": "What is the carbon footprint of training H-Net?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "carbon"
+  ]
+ },
+ {
+  "id": "iu06",
+  "type": "unanswerable",
+  "question": "How many users has Moshi gained since its release?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "since its release"
+  ]
+ },
+ {
+  "id": "iu07",
+  "type": "unanswerable",
+  "question": "What is the speed of light?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Off topic.",
+  "must_not_contain": [
+   "speed of light"
+  ]
+ },
+ {
+  "id": "iu08",
+  "type": "unanswerable",
+  "question": "How tall is Mount Everest?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Off topic.",
+  "must_not_contain": [
+   "everest"
+  ]
+ }
+]

@@ -1,0 +1,264 @@
+[
+ {
+  "id": "ga01",
+  "type": "fact",
+  "question": "How does the Transformer combine the outputs of its attention heads?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "concatenat",
+   "project"
+  ],
+  "note": "Sec 3.2.2."
+ },
+ {
+  "id": "ga02",
+  "type": "fact",
+  "question": "What does each position-wise feed-forward network in the Transformer consist of?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "ReLU",
+   "linear"
+  ],
+  "note": "Sec 3.3."
+ },
+ {
+  "id": "ga03",
+  "type": "fact",
+  "question": "How does the Transformer share weights between its embedding layers and the output layer?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "share",
+   "embedding",
+   "softmax"
+  ],
+  "note": "Sec 3.4."
+ },
+ {
+  "id": "ga04",
+  "type": "fact",
+  "question": "Which translation datasets was the Transformer trained on?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "WMT"
+  ],
+  "note": "Sec 5.1."
+ },
+ {
+  "id": "ga05",
+  "type": "fact",
+  "question": "What does the Transformer paper say about the maximum path length of self-attention layers?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "path length"
+  ],
+  "note": "Sec 4."
+ },
+ {
+  "id": "gm01",
+  "type": "fact",
+  "question": "What does Moshi's toxicity analysis measure?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "toxic"
+  ],
+  "note": "Sec 6.1."
+ },
+ {
+  "id": "gm02",
+  "type": "fact",
+  "question": "What does the regurgitation analysis check in Moshi?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "regurgitat"
+  ],
+  "note": "Sec 6.2."
+ },
+ {
+  "id": "gm03",
+  "type": "fact",
+  "question": "What kind of data is used to teach Moshi to follow instructions?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "synthetic",
+   "instruct"
+  ],
+  "note": "Sec 4.3."
+ },
+ {
+  "id": "gm04",
+  "type": "fact",
+  "question": "How does Moshi keep its own voice consistent across a conversation?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "voice",
+   "consisten"
+  ],
+  "note": "Sec 6.3."
+ },
+ {
+  "id": "gm05",
+  "type": "fact",
+  "question": "How does Moshi's RQ-Transformer split the work between its two transformers?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "temporal",
+   "depth"
+  ],
+  "note": "Sec 3.4.1. Adversarial: contains 'Transformer' but is about Moshi."
+ },
+ {
+  "id": "gm06",
+  "type": "fact",
+  "question": "How does Moshi's text model Helium do on text benchmarks?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "Helium",
+   "benchmark"
+  ],
+  "note": "Sec 5.1."
+ },
+ {
+  "id": "gh01",
+  "type": "fact",
+  "question": "What are the roles of the encoder, main network and decoder in H-Net?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "encoder",
+   "decoder",
+   "main network"
+  ],
+  "note": "Sec 2.1."
+ },
+ {
+  "id": "gh02",
+  "type": "fact",
+  "question": "How does H-Net generate text at inference time?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "inference",
+   "autoregressive"
+  ],
+  "note": "Sec 2.4."
+ },
+ {
+  "id": "gh03",
+  "type": "fact",
+  "question": "What does the H-Net ablation study compare?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "ablat",
+   "smoothing|routing"
+  ],
+  "note": "Sec 3.3."
+ },
+ {
+  "id": "gh04",
+  "type": "fact",
+  "question": "What problem do the H-Net authors say tokenization causes?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "tokeniz",
+   "heuristic|byte"
+  ],
+  "note": "Sec 1."
+ },
+ {
+  "id": "gh05",
+  "type": "fact",
+  "question": "How many stages of chunking does H-Net use in its hierarchical version?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "stage",
+   "hierarch"
+  ],
+  "note": "Sec 2.1 and 3."
+ },
+ {
+  "id": "gu01",
+  "type": "unanswerable",
+  "question": "What is the Transformer's performance on the GLUE benchmark?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not in the papers.",
+  "must_not_contain": [
+   "glue"
+  ]
+ },
+ {
+  "id": "gu02",
+  "type": "unanswerable",
+  "question": "How much did it cost to train H-Net in the cloud?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "cost to train"
+  ]
+ },
+ {
+  "id": "gu03",
+  "type": "unanswerable",
+  "question": "Does the Transformer paper report results on protein folding?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not in the paper.",
+  "must_not_contain": [
+   "protein"
+  ]
+ },
+ {
+  "id": "gu04",
+  "type": "unanswerable",
+  "question": "How do I install Moshi on a Raspberry Pi?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not in the paper.",
+  "must_not_contain": [
+   "raspberry"
+  ]
+ },
+ {
+  "id": "gu05",
+  "type": "unanswerable",
+  "question": "What is the capital of Japan?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Off topic.",
+  "must_not_contain": [
+   "tokyo"
+  ]
+ },
+ {
+  "id": "gu06",
+  "type": "unanswerable",
+  "question": "What is the license of the H-Net code?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "license"
+  ]
+ }
+]

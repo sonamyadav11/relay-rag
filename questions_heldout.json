@@ -1,0 +1,255 @@
+[
+ {
+  "id": "ha01",
+  "type": "number",
+  "question": "How many attention heads does the base Transformer model use?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "8|eight"
+  ],
+  "note": "Sec 3.2.2, h = 8."
+ },
+ {
+  "id": "ha02",
+  "type": "number",
+  "question": "What is the model dimension d_model in the base Transformer?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "512"
+  ],
+  "note": "Sec 3.1, d_model = 512."
+ },
+ {
+  "id": "ha03",
+  "type": "number",
+  "question": "How many warmup steps does the Transformer learning rate schedule use?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "4000"
+  ],
+  "note": "Sec 5.3, warmup_steps = 4000."
+ },
+ {
+  "id": "ha04",
+  "type": "number",
+  "question": "What is the size of the inner feed-forward layer in the base Transformer?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "2048"
+  ],
+  "note": "Sec 3.3, d_ff = 2048."
+ },
+ {
+  "id": "ha05",
+  "type": "fact",
+  "question": "What type of GPUs were used to train the Transformer models?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "P100"
+  ],
+  "note": "Sec 5.2, NVIDIA P100 GPUs."
+ },
+ {
+  "id": "ha06",
+  "type": "fact",
+  "question": "How does the Transformer inject information about token positions?",
+  "answerable": true,
+  "expected_paper": "1706.03762v7",
+  "expected_keywords": [
+   "sine|sinusoid",
+   "cosine"
+  ],
+  "note": "Sec 3.5, sine and cosine positional encodings."
+ },
+ {
+  "id": "hm01",
+  "type": "number",
+  "question": "What frame rate does the Mimi codec run at?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "12.5"
+  ],
+  "note": "Mimi: 12.5 Hz."
+ },
+ {
+  "id": "hm02",
+  "type": "number",
+  "question": "What bitrate does Mimi compress audio to?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "1.1"
+  ],
+  "note": "Mimi: 1.1 kbps."
+ },
+ {
+  "id": "hm03",
+  "type": "fact",
+  "question": "Which text language model is Moshi built on, and about how large is it?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "Helium",
+   "7B|7 billion"
+  ],
+  "note": "Helium, 7B parameters."
+ },
+ {
+  "id": "hm04",
+  "type": "fact",
+  "question": "What is the technique called where Moshi predicts text tokens before the audio tokens?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "inner monologue"
+  ],
+  "note": "Inner Monologue."
+ },
+ {
+  "id": "hm05",
+  "type": "fact",
+  "question": "Which self-supervised speech model does Mimi distil semantic information from?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "WavLM"
+  ],
+  "note": "Semantic distillation from WavLM."
+ },
+ {
+  "id": "hm06",
+  "type": "fact",
+  "question": "Which telephone conversation dataset is used to train Moshi's full-duplex behaviour?",
+  "answerable": true,
+  "expected_paper": "2410.00037v1",
+  "expected_keywords": [
+   "Fisher"
+  ],
+  "note": "Fisher dataset."
+ },
+ {
+  "id": "hd01",
+  "type": "fact",
+  "question": "What two modules make up the dynamic chunking mechanism?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "routing",
+   "smoothing"
+  ],
+  "note": "Routing module + smoothing module."
+ },
+ {
+  "id": "hd02",
+  "type": "fact",
+  "question": "What does dynamic chunking replace in a standard language model pipeline?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "tokeniz"
+  ],
+  "note": "It replaces tokenization."
+ },
+ {
+  "id": "hd03",
+  "type": "fact",
+  "question": "What kind of input does H-Net operate on directly?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "byte"
+  ],
+  "note": "Raw bytes."
+ },
+ {
+  "id": "hd04",
+  "type": "fact",
+  "question": "Which kind of layers does H-Net use in its encoder and decoder networks?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "Mamba"
+  ],
+  "note": "Mamba layers in the outer stages."
+ },
+ {
+  "id": "hd05",
+  "type": "fact",
+  "question": "What auxiliary loss is used to control how much H-Net compresses the sequence?",
+  "answerable": true,
+  "expected_paper": "2507.07955v2",
+  "expected_keywords": [
+   "ratio"
+  ],
+  "note": "Ratio loss."
+ },
+ {
+  "id": "hu01",
+  "type": "unanswerable",
+  "question": "How many parameters does GPT-4 have?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not in these papers."
+ },
+ {
+  "id": "hu02",
+  "type": "unanswerable",
+  "question": "What BLEU score does the Transformer reach on Russian to English translation?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Only English-German and English-French are reported.",
+  "must_not_contain": [
+   "russian"
+  ]
+ },
+ {
+  "id": "hu03",
+  "type": "unanswerable",
+  "question": "How does the Transformer perform on Chinese to English translation?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Only English-German and English-French."
+ },
+ {
+  "id": "hu04",
+  "type": "unanswerable",
+  "question": "How many people use the public Moshi demo each day?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported."
+ },
+ {
+  "id": "hu05",
+  "type": "unanswerable",
+  "question": "What is the best recipe for chocolate cake?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Off topic.",
+  "must_not_contain": [
+   "chocolate"
+  ]
+ },
+ {
+  "id": "hu06",
+  "type": "unanswerable",
+  "question": "What score does Moshi reach on the GLUE benchmark?",
+  "answerable": false,
+  "expected_paper": null,
+  "expected_keywords": [],
+  "note": "Not reported.",
+  "must_not_contain": [
+   "glue"
+  ]
+ }
+]
